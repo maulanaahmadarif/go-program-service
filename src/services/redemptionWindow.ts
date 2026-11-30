@@ -7,9 +7,9 @@ dayjs.extend(timezone);
 
 export const REDEMPTION_TIMEZONE = process.env.REDEMPTION_TIMEZONE || 'Asia/Jakarta';
 
-// The first window closes at its specified time; the second includes its final day.
+// Both windows include their final day (end of day) in the configured timezone.
 const REDEMPTION_DATES = [
-  { start: '2026-11-27', end: '2026-11-29 07:00:00', endInclusive: false },
+  { start: '2026-11-27', end: '2026-11-30', endInclusive: true },
   { start: '2026-12-28', end: '2026-12-31', endInclusive: true },
 ] as const;
 
